@@ -1,7 +1,7 @@
 ## Hi, my name is Enzo Ozaki!
 ## Welcome to my Github profile 👋
 
-Estou começando a estudar progrmação, atualmente estou estudando pela Alura, escolhendo a faculdade onde cursar.
+Estou começando a estudar programação, atualmente estou estudando pela Alura, escolhendo a faculdade onde cursar.
 Moro em São Paulo
 
 ## Estou aprendendo:
